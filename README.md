@@ -1,8 +1,8 @@
-# CensorMe!
+# CensorMe! by @chavngmin
 
-Bot Telegram yang otomatis mengirim ulang foto, GIF/animation, dan video menggunakan **native Telegram Spoiler**. Media akan tampil tertutup oleh efek spoiler Telegram dan penerima perlu mengetuknya untuk melihat.
+Bot Telegram yang otomatis mengirim ulang foto, GIF/animation, dan video menggunakan **native Telegram Spoiler**. Media akan tampil tertutup oleh efek spoiler Telegram dan penerima perlu mengetuknya untuk melihat hohohoooo.
 
-> CensorMe bukan pendeteksi konten, bukan AI moderation, dan tidak memburamkan atau mengedit file media. Bot hanya memakai parameter `has_spoiler=True` dari Telegram Bot API.
+> CensorMe memakai parameter `has_spoiler=True` dari Telegram Bot API.
 
 ## Yang didukung
 - Foto (`sendPhoto` dengan `has_spoiler=True`)
@@ -11,7 +11,7 @@ Bot Telegram yang otomatis mengirim ulang foto, GIF/animation, dan video menggun
 - MP4/GIF yang dikirim sebagai dokumen: dicoba dikirim ulang sebagai video/animation agar dapat memakai spoiler native.
 - Caption dan caption entities diteruskan saat mengirim ulang.
 
-**Batasan Telegram:** tidak semua jenis dokumen mendukung native spoiler. File gambar/video yang dikirim sebagai dokumen umum mungkin tidak bisa diberi spoiler. Untuk hasil terbaik, kirim media sebagai foto, GIF/animation, atau video biasa, bukan sebagai file/document.
+**Batasan Telegram:** tidak semua jenis dokumen mendukung native spoiler. File gambar/video yang dikirim sebagai dokumen umum mungkin tidak bisa diberi spoiler. Untuk hasil terbaik, kirim media sebagai foto, GIF/animation, atau video biasa dan tida sebagai file/document.
 
 ## Cara kerja
 1. Pengguna mengirim media ke chat tempat bot berada.
